@@ -1,0 +1,26 @@
+# Developed for Anunzio International by Anzul Aqeel. Contact +971545822608 or +971585515742. Linkedin Profile: linkedin.com/in/anzulaqeel
+
+name: 'CSS Bundle Size Watcher'
+description: 'Fails build if CSS files exceed size limits.'
+author: 'Anzul Aqeel'
+inputs:
+  pattern:
+    description: 'Glob pattern to match CSS files'
+    required: false
+    default: '**/*.css'
+  max_size_kb:
+    description: 'Maximum permitted size in KB'
+    required: false
+    default: '100'
+  max_gzip_kb:
+    description: 'Maximum permitted gzipped size in KB'
+    required: false
+    default: '30'
+runs:
+  using: 'node16'
+  main: 'index.js'
+branding:
+  icon: 'eye'
+  color: 'purple'
+
+# Developed for Anunzio International by Anzul Aqeel. Contact +971545822608 or +971585515742. Linkedin Profile: linkedin.com/in/anzulaqeel
